@@ -1,5 +1,6 @@
 1 Open nano 
   nano tank_battle.py
+
 2 Paste this
 
 import random
